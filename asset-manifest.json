@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/arizona/static/css/main.e6c13ad2.css",
+    "main.js": "/arizona/static/js/main.6fc06d67.js",
+    "static/js/453.4d759512.chunk.js": "/arizona/static/js/453.4d759512.chunk.js",
+    "index.html": "/arizona/index.html",
+    "main.e6c13ad2.css.map": "/arizona/static/css/main.e6c13ad2.css.map",
+    "main.6fc06d67.js.map": "/arizona/static/js/main.6fc06d67.js.map",
+    "453.4d759512.chunk.js.map": "/arizona/static/js/453.4d759512.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.6fc06d67.js"
+  ]
+}
